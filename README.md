@@ -1,4 +1,4 @@
-# DochaT — Chat with Your PDFs
+Chat with Your PDFs
 
 **DochaT** is an AI-powered document question-answering application that allows users to interact with their PDF documents through natural language conversations.
 
